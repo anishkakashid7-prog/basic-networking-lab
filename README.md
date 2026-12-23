@@ -43,8 +43,14 @@ Status: In Progress.
 - Network configuration
 - Connectivity testing
 
+
 *Author
 First Year Computer Engineering Student
 
-## Project Status
+*Project Status
 In Progress
+ Project Screenshots
+
+*Kali Linux Network Configuration
+
+![Kali Linux](1st%20project.png)
